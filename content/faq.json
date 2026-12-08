@@ -1,0 +1,158 @@
+{
+ "riis": [
+  {
+   "q": "How do you know it's true?",
+   "a": "I've walked these streets for twenty years as a police reporter. I count the people in a room. I read the Health Department's death records. And I photograph what I find, at night, with flash powder, so nobody can say I made it up. A picture of six children asleep on one floor ends the argument."
+  },
+  {
+   "q": "What will our money pay for?",
+   "a": "Lantern slides and lectures. I put my photographs on a screen in churches and halls, from Boston to Chicago, and the audience sees the tenements for themselves. Then I tell them which laws their city still lacks. People who have seen it vote differently."
+  },
+  {
+   "q": "Hasn't New York already fixed this?",
+   "a": "New York passed a good law in 1901, and it's working on new buildings. But the old ones are still standing, and most cities have no law at all. A law is a beginning. The pictures keep it from being forgotten."
+  },
+  {
+   "q": "Who is fighting you?",
+   "a": "The owners. Every new rule costs them money: a window, a toilet, a fire escape. They say the poor live this way by choice. I invite them to spend a night in Mulberry Bend. None have taken me up on it."
+  },
+  {
+   "q": "Do you have powerful friends?",
+   "a": "One. Theodore Roosevelt walked these streets with me at midnight when he was police commissioner. He's in the White House now. He calls me the most useful citizen of New York. I try to deserve it."
+  },
+  {
+   "q": "What do you think of the people who live there?",
+   "a": "I'll be honest. I've written unkind things about some immigrant groups, and I'm not proud of all of it. But I've never once said they deserve these rooms. Nobody deserves these rooms."
+  }
+ ],
+ "spargo": [
+  {
+   "q": "How do you know it's true?",
+   "a": "I went myself, into the breakers and the mills. I talked to the boys and their mothers. I tried the work. The census counts almost one in five children between ten and fifteen at work in this country. I didn't invent a single one of them."
+  },
+  {
+   "q": "What law would fix it?",
+   "a": "A national law. Today a boy too young for a breaker in one state crosses the line and works in the next. Only Congress can close every door at once. And every child must be in school, or the mill will just take him back."
+  },
+  {
+   "q": "How long will it take?",
+   "a": "Longer than it should. The owners will fight it, and so will some families who need the sixty cents. And if Congress passes a law, the courts may say it has no power to. I believe we'll win. I don't believe we'll win fast."
+  },
+  {
+   "q": "Who else is working on this?",
+   "a": "The National Child Labor Committee formed two years ago, and reformers in many states are with us. Women's clubs and churches too. What they need are facts and faces, and that's what this book gives them."
+  },
+  {
+   "q": "Why do families send their kids to work?",
+   "a": "Because the father's wage won't feed them. That's the hardest part. Ban child labor without paying the fathers a living wage, and you starve the family. I'm a socialist. I think the whole system needs fixing, not just the breaker."
+  },
+  {
+   "q": "What will our money pay for?",
+   "a": "Printing the book cheaply enough that every teacher, minister and lawmaker can buy it, and travel to the mills of the South, where the children are youngest. Bitter Cry is the title. I want the whole country to hear it."
+  }
+ ],
+ "tarbell": [
+  {
+   "q": "How do you know it's true?",
+   "a": "Every claim comes from a document: lawsuits, testimony before Congress and state legislatures, railroad rate sheets, and Standard Oil's own records. I spent five years on it. If Mr. Rockefeller could prove one line false, he would have sued me by now. He hasn't."
+  },
+  {
+   "q": "Isn't it just good business to be big?",
+   "a": "Being big isn't the crime. Mr. Rockefeller is a genius at organization. The crime is cheating: secret railroad rebates no rival could get. A race isn't fair when one runner gets a train ticket."
+  },
+  {
+   "q": "What law would fix it?",
+   "a": "Two kinds. Railroads must charge everyone the same published rate, and the government must actually enforce the Sherman Antitrust Act, which has been on the books since 1890 and barely used. Congress is debating railroad rates right now."
+  },
+  {
+   "q": "Isn't this just revenge for your father?",
+   "a": "I've asked myself that. It's why I check everything twice. My father's story is why I started. The documents are why I'm right."
+  },
+  {
+   "q": "Who is fighting you?",
+   "a": "The richest company in the world, with the best lawyers money can buy. They call me \"Miss Tarbarrel.\" I take it as proof I've hit something."
+  },
+  {
+   "q": "Is anyone in Washington listening?",
+   "a": "President Roosevelt is. His Bureau of Corporations is investigating oil right now. I'd say the case is closer than anyone thinks."
+  }
+ ],
+ "wells": [
+  {
+   "q": "How do you know your numbers are right?",
+   "a": "I use the Chicago Tribune's yearly count, and the reports of white newspapers in the towns where it happened. I use their own words, so no one can say I made it up. When they say a man was lynched for a crime, I check what he was charged with. Most often, nothing like it."
+  },
+  {
+   "q": "What will our money pay for?",
+   "a": "Pamphlets, printed and mailed. Lectures, here and in England, where shame works on American businessmen. And investigators who go to the town afterward and write down what really happened, before the story is buried."
+  },
+  {
+   "q": "Why won't Congress act?",
+   "a": "Because Southern senators will block any bill, and because most of the people being killed cannot vote. The men who could stop it don't answer to the people it happens to. That is the problem underneath the problem."
+  },
+  {
+   "q": "Is it dangerous for you?",
+   "a": "They burned my press and promised to hang me if I came back to Memphis. I bought a pistol, and I kept writing. One had better die fighting injustice than die like a dog or a rat in a trap."
+  },
+  {
+   "q": "Why should a New York magazine care about the South?",
+   "a": "It isn't only the South. Mobs have killed people in Illinois and Ohio too. And a country that lets a crowd hold a burning as a holiday cannot call itself a nation of laws. It's your national crime, not Mississippi's."
+  },
+  {
+   "q": "What happens if we pass?",
+   "a": "I keep going. I always have. But the record gets thinner, and more of these murders go unwritten. Someday this country will pass that law. I want the record ready when it does."
+  }
+ ],
+ "steffens": [
+  {
+   "q": "How do you know it's true?",
+   "a": "Court testimony. The St. Louis boodlers confessed under oath, and some were convicted. I went to the city, read the records, and talked to the prosecutor and the men he put on trial. I name names. Names can sue, so names had better be right."
+  },
+  {
+   "q": "Isn't this just a few bad politicians?",
+   "a": "That's what everybody wants to believe. But it's the businessmen who pay the bribes, and the voters who don't pay attention. The misgovernment of the American people is misgovernment by the American people."
+  },
+  {
+   "q": "What's the fix?",
+   "a": "Voters. Honest prosecutors like Folk. And new tools: let the people propose laws themselves, vote on them directly, and recall a crooked official without waiting for the next election. Some states are already trying it."
+  },
+  {
+   "q": "What other cities?",
+   "a": "Minneapolis, Pittsburgh, Philadelphia, Chicago, New York. I've written about all of them. Every one has its own machine and its own way of stealing. Your money buys the next city, and the one after that."
+  },
+  {
+   "q": "Who's fighting you?",
+   "a": "The bosses, of course. But the hardest opponent is a tired public. People shrug and say all politicians are crooks. I want them angry enough to vote."
+  },
+  {
+   "q": "Does it actually work?",
+   "a": "Folk went from prosecutor to governor. Reform mayors have won in cities I wrote about. When people see the facts, they act. Not every time. Often enough."
+  }
+ ],
+ "malloy": [
+  {
+   "q": "How do you know it's true?",
+   "a": "I've got my man inside, and he's never steered me wrong. Well, hardly ever. In this business you go with your gut, and my gut has sold millions of papers. You want a notarized letter from an anarchist? They don't write those."
+  },
+  {
+   "q": "Can we meet your source?",
+   "a": "Not a chance. The Red Hand would kill him. You'll have to trust me, the way a hundred thousand readers trust me every morning. He'll come forward once it's printed. They always do."
+  },
+  {
+   "q": "What did your Maine story get right?",
+   "a": "It got the country moving! Nobody ever proved exactly what blew up that ship. Some folks say it was an accident in the coal bunker. But it didn't matter. We sold papers, and we won the war."
+  },
+  {
+   "q": "What reform will this story win?",
+   "a": "Reform? Look, my job is to get people reading. The police can handle the anarchists. You fund the story, the city buys the paper, The Searchlight is the biggest name in New York. That's a return."
+  },
+  {
+   "q": "What if it turns out to be false?",
+   "a": "Then we run a correction on page twenty-six, in small type. Nobody reads those. Meanwhile, we've sold the paper. You worry too much."
+  },
+  {
+   "q": "What will our money pay for?",
+   "a": "My man's fee, mostly. Information isn't cheap. A little for the artist who'll draw the anarchists, and the rest for extra print runs. When this hits, you'll need them."
+  }
+ ]
+}

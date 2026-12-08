@@ -1,0 +1,102 @@
+{
+ "defaultOrder": [
+  "riis",
+  "spargo",
+  "tarbell",
+  "wells",
+  "steffens",
+  "malloy"
+ ],
+ "briefing": {
+  "title": "Welcome to The Searchlight",
+  "speaker": "Cornelia Hale",
+  "role": "Publisher, The Searchlight",
+  "place": "Park Row, New York City, 1906"
+ },
+ "pitches": {
+  "riis": {
+   "title": "How the Other Half Lives",
+   "year": "1890",
+   "place": "The tenements of New York City",
+   "speaker": "Jacob Riis",
+   "role": "Police reporter and photographer",
+   "tagline": "Light is the cure.",
+   "seeking": "Funding for photographs and lantern-slide lectures",
+   "prospectus": {
+    "buying": "Overcrowded, unsafe tenements and the landlords who profit from them",
+    "earns": "Photographs, lantern slides and lectures in cities across the country",
+    "promise": "Housing laws like New York's 1901 Tenement House Act, everywhere"
+   }
+  },
+  "spargo": {
+   "title": "The Bitter Cry of the Children",
+   "year": "1906",
+   "place": "The coal breakers of Pennsylvania",
+   "speaker": "John Spargo",
+   "role": "Socialist writer, former stonecutter",
+   "tagline": "I could not do that work and live.",
+   "seeking": "Funding to print and spread his book on child labor",
+   "prospectus": {
+    "buying": "Children of 10 and 12 working in mines and mills instead of school",
+    "earns": "A cheap edition of the book and travel to the mills",
+    "promise": "A national child labor law, and every child in school"
+   }
+  },
+  "tarbell": {
+   "title": "The History of the Standard Oil Company",
+   "year": "1904",
+   "place": "The oil country of western Pennsylvania",
+   "speaker": "Ida Tarbell",
+   "role": "Investigative journalist",
+   "tagline": "I don't print a line I can't prove.",
+   "seeking": "Funding to carry her Standard Oil investigation further",
+   "prospectus": {
+    "buying": "Standard Oil's secret railroad deals and its crushed competitors",
+    "earns": "Research in court records, rate sheets and company documents",
+    "promise": "Antitrust laws that are actually enforced, and fair railroad rates"
+   }
+  },
+  "wells": {
+   "title": "Lynch Law in America",
+   "year": "1900",
+   "place": "Chicago, after being driven from Memphis",
+   "speaker": "Ida B. Wells-Barnett",
+   "role": "Journalist and anti-lynching crusader",
+   "tagline": "Pay for the record.",
+   "seeking": "Funding for pamphlets, lectures and investigators",
+   "prospectus": {
+    "buying": "Lynching: mob murder without trial, carried out in public",
+    "earns": "Printed records, lecture tours and on-the-ground investigations",
+    "promise": "A federal anti-lynching law"
+   }
+  },
+  "steffens": {
+   "title": "The Shame of the Cities",
+   "year": "1904",
+   "place": "St. Louis, Missouri, and every big city",
+   "speaker": "Lincoln Steffens",
+   "role": "Magazine reporter and editor",
+   "tagline": "Not one bad apple. The barrel.",
+   "seeking": "Funding to expose the next corrupt city",
+   "prospectus": {
+    "buying": "City governments sold to businesses for bribes",
+    "earns": "Travel, court records and interviews, with real names named",
+    "promise": "Voters who clean house, honest prosecutors and direct democracy"
+   }
+  },
+  "malloy": {
+   "title": "The Red Hand",
+   "year": "Sunday",
+   "place": "Park Row, New York City",
+   "speaker": "Chester \"Scoop\" Malloy",
+   "role": "Star reporter for the daily papers",
+   "tagline": "Half a million copies by Monday.",
+   "seeking": "Funding for the biggest story in New York",
+   "prospectus": {
+    "buying": "An anarchist plot to poison the city's water supply",
+    "earns": "His inside man's fee, an artist and extra print runs",
+    "promise": "The biggest circulation in New York"
+   }
+  }
+ }
+}
