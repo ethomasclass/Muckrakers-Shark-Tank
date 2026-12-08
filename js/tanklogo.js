@@ -7,5 +7,5 @@ export const tankEmblem = () => `<svg viewBox="0 0 300 230" xmlns="http://www.w3
   <rect x="34" y="62" width="82" height="66" rx="12" fill="#b8873a" stroke="#1a1410" stroke-width="6" transform="rotate(-14 75 95)"/>
   <circle cx="110" cy="86" r="26" fill="#fff6d6" stroke="#1a1410" stroke-width="6"/>
   <circle cx="110" cy="86" r="12" fill="#fffbe8"/>
-  <text x="150" y="208" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-weight="900" font-size="34" letter-spacing="2" fill="#f3e6c4">THE SEARCHLIGHT</text>
+  <text x="150" y="208" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-weight="900" font-size="30" textLength="280" lengthAdjust="spacingAndGlyphs" fill="#f3e6c4">THE SEARCHLIGHT</text>
 </svg>`;
