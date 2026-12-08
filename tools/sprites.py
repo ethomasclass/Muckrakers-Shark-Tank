@@ -26,7 +26,7 @@ RAW = os.path.join(ROOT, "assets", "sprites", "raw")
 OUT = os.path.join(ROOT, "assets", "sprites")
 INDEX = os.path.join(ROOT, "content", "sprites.json")
 PLAN = os.path.join(HERE, "sprite_frames.json")
-HEIGHT = 1040
+HEIGHT = 900
 
 
 def load(pid, name):

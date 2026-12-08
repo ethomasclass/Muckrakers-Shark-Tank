@@ -1,1 +1,44 @@
-{}
+{
+ "briefing": {
+  "closed": "closed.webp",
+  "mid": "mid.webp",
+  "open": "open.webp",
+  "blink": "blink.webp"
+ },
+ "riis": {
+  "closed": "closed.webp",
+  "mid": "mid.webp",
+  "open": "open.webp",
+  "blink": "blink.webp"
+ },
+ "spargo": {
+  "closed": "closed.webp",
+  "mid": "mid.webp",
+  "open": "open.webp",
+  "blink": "blink.webp"
+ },
+ "tarbell": {
+  "closed": "closed.webp",
+  "mid": "mid.webp",
+  "open": "open.webp",
+  "blink": "blink.webp"
+ },
+ "wells": {
+  "closed": "closed.webp",
+  "mid": "mid.webp",
+  "open": "open.webp",
+  "blink": "blink.webp"
+ },
+ "steffens": {
+  "closed": "closed.webp",
+  "mid": "mid.webp",
+  "open": "open.webp",
+  "blink": "blink.webp"
+ },
+ "malloy": {
+  "closed": "closed.webp",
+  "mid": "mid.webp",
+  "open": "open.webp",
+  "blink": "blink.webp"
+ }
+}

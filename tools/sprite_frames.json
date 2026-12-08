@@ -1,30 +1,107 @@
 {
-  "turnpike": {
+  "briefing": {
     "anchor": "closed",
-    "face": [520, 180, 860, 500],
-    "frames": { "closed": "closed.jpg", "open": "open.jpg", "blink": "blink.jpg" }
+    "face": [
+      230,
+      120,
+      460,
+      330
+    ],
+    "frames": {
+      "closed": "closed.png",
+      "mid": "mid.png",
+      "open": "open.png",
+      "blink": "blink.png"
+    }
   },
-  "slater": {
+  "riis": {
     "anchor": "closed",
-    "face": [600, 200, 900, 480],
-    "frames": { "closed": "closed.jpg", "mid": "mid.jpg", "open": "open.jpg", "blink": "blink.jpg" }
+    "face": [
+      240,
+      140,
+      460,
+      320
+    ],
+    "frames": {
+      "closed": "closed.png",
+      "mid": "mid.png",
+      "open": "open.png",
+      "blink": "blink.png"
+    }
   },
-  "steamboat": {
-    "anchor": "mid",
-    "face": [560, 230, 840, 480],
-    "frames": { "mid": "mid.jpg", "open": "open.jpg", "blink": "blink.jpg" },
-    "compose": { "closed": { "base": "mid", "from": "blink.jpg", "box": [680, 390, 800, 462] } }
+  "spargo": {
+    "anchor": "closed",
+    "face": [
+      240,
+      110,
+      460,
+      320
+    ],
+    "frames": {
+      "closed": "closed.png",
+      "mid": "mid.png",
+      "open": "open.png",
+      "blink": "blink.png"
+    }
   },
-  "erie": {
-    "anchor": "mid",
-    "face": [540, 230, 810, 450],
-    "frames": { "mid": "mid.jpg", "open": "open.jpg", "blink": "blink.jpg" },
-    "compose": { "closed": { "base": "mid", "from": "blink.jpg", "box": [585, 322, 690, 398] } }
+  "tarbell": {
+    "anchor": "closed",
+    "face": [
+      240,
+      130,
+      450,
+      310
+    ],
+    "frames": {
+      "closed": "closed.png",
+      "mid": "mid.png",
+      "open": "open.png",
+      "blink": "blink.png"
+    }
   },
-  "northerncross": {
-    "anchor": "mid",
-    "face": [560, 190, 900, 460],
-    "frames": { "mid": "mid.jpg", "open": "open.jpg", "blink": "blink.jpg" },
-    "compose": { "closed": { "base": "mid", "from": "blink.jpg", "box": [630, 300, 810, 392] } }
+  "wells": {
+    "anchor": "closed",
+    "face": [
+      240,
+      130,
+      460,
+      320
+    ],
+    "frames": {
+      "closed": "closed.png",
+      "mid": "mid.png",
+      "open": "open.png",
+      "blink": "blink.png"
+    }
+  },
+  "steffens": {
+    "anchor": "closed",
+    "face": [
+      240,
+      110,
+      450,
+      330
+    ],
+    "frames": {
+      "closed": "closed.png",
+      "mid": "mid.png",
+      "open": "open.png",
+      "blink": "blink.png"
+    }
+  },
+  "malloy": {
+    "anchor": "closed",
+    "face": [
+      240,
+      140,
+      450,
+      320
+    ],
+    "frames": {
+      "closed": "closed.png",
+      "mid": "mid.png",
+      "open": "open.png",
+      "blink": "blink.png"
+    }
   }
 }

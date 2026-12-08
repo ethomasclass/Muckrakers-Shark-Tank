@@ -2,14 +2,14 @@
  "briefing": [
   {
    "cue": "muckrakers",
-   "art": "b1",
    "title": "The Man with the Muck-rake",
    "lead": "April 1906: President Roosevelt names a new kind of reporter",
    "facts": [
     "He compared them to a man raking filth who never looks up",
     "He meant it as a warning, and they wore it as a badge",
     "Their stories ran in cheap magazines read by millions"
-   ]
+   ],
+   "img": "b1.webp"
   },
   {
    "cue": "true",
@@ -35,27 +35,27 @@
   },
   {
    "cue": "sold a war",
-   "art": "b4",
    "title": "The yellow papers, 1898",
    "lead": "Sensational headlines helped push the country into war with Spain",
    "facts": [
     "\"Remember the Maine!\" sold millions of papers",
     "No one proved who or what sank the ship",
     "Yellow journalism: big headlines, thin facts"
-   ]
+   ],
+   "img": "b4.webp"
   }
  ],
  "riis": [
   {
    "cue": "into tenements",
-   "art": "ri1",
    "title": "The tenements",
    "lead": "Three-fourths of New York lives in them",
    "facts": [
     "Whole families in one or two rooms",
     "Inner rooms with no window at all",
     "Disease and crime spread fast"
-   ]
+   ],
+   "img": "ri1.webp"
   },
   {
    "cue": "Landlords",
@@ -70,14 +70,14 @@
   },
   {
    "cue": "flash powder",
-   "art": "ri3",
    "title": "Proof by flash powder",
    "lead": "Riis photographs the tenements at night",
    "facts": [
     "Flash powder lights rooms the sun never reaches",
     "Lantern-slide lectures show the photos to big audiences",
     "How the Other Half Lives, 1890"
-   ]
+   ],
+   "img": "ri3.webp"
   },
   {
    "cue": "Tenement House Act",
@@ -94,25 +94,25 @@
  "spargo": [
   {
    "cue": "Pennsylvania",
-   "art": "sp1",
    "title": "Coal country",
    "lead": "The anthracite mines of eastern Pennsylvania",
    "facts": [
     "Coal is crushed and cleaned in tall wooden breakers",
     "The work is dusty, loud and dangerous",
     "The Bitter Cry of the Children, 1906"
-   ]
+   ],
+   "img": "sp1.webp"
   },
   {
    "cue": "Boys",
-   "art": "sp2",
    "title": "The breaker boys",
    "lead": "Children pick slate out of rushing coal",
    "facts": [
     "Hunched over chutes for 10 hours a day",
     "Crushed fingers are common; some boys are killed",
     "Dust causes asthma and \"miners' consumption\""
-   ]
+   ],
+   "img": "sp2.webp"
   },
   {
    "cue": "fifty or sixty cents",
@@ -140,25 +140,25 @@
  "tarbell": [
   {
    "cue": "Pennsylvania",
-   "art": "ta1",
    "title": "Oil country",
    "lead": "Tarbell grew up among the oil wells of western Pennsylvania",
    "facts": [
     "Her father was an independent oil producer",
     "She watched Standard Oil squeeze out his neighbors",
     "The History of the Standard Oil Company, 1902–1904"
-   ]
+   ],
+   "img": "ta1.webp"
   },
   {
    "cue": "railroads",
-   "art": "ta2",
    "title": "Secret deals with the railroads",
    "lead": "Standard Oil shipped cheaper than anyone else for 15 years",
    "facts": [
     "Secret rebates no competitor could get",
     "Rivals paid more, or could not ship at all",
     "One by one, they sold out or went broke"
-   ]
+   ],
+   "img": "ta2.webp"
   },
   {
    "cue": "nine of every ten",
@@ -173,38 +173,38 @@
   },
   {
    "cue": "documents",
-   "art": "ta4",
    "title": "The documents",
    "lead": "Five years of research behind every line",
    "facts": [
     "Court testimony and lawsuits",
     "Railroad rate sheets",
     "The company's own records"
-   ]
+   ],
+   "img": "ta4.webp"
   }
  ],
  "wells": [
   {
    "cue": "Memphis",
-   "art": "we1",
    "title": "Memphis, 1892",
    "lead": "A mob destroys the office of her newspaper, Free Speech",
    "facts": [
     "She was threatened with death if she returned",
     "She moved north and kept publishing",
     "Southern Horrors, 1892; A Red Record, 1895"
-   ]
+   ],
+   "img": "we1.webp"
   },
   {
    "cue": "publicity",
-   "art": "we2",
    "title": "\"The greatest publicity\"",
    "lead": "Lynchings were public events, not secret crimes",
    "facts": [
     "About 200 people killed by mobs each year, on average",
     "No sworn complaint, no trial, no defense, no appeal",
     "Crowds, excursion trains, even school holidays"
-   ]
+   ],
+   "img": "we2.webp"
   },
   {
    "cue": "numbers",
@@ -232,36 +232,36 @@
  "steffens": [
   {
    "cue": "St. Louis",
-   "art": "st1",
    "title": "St. Louis",
    "lead": "Fourth-largest city in the U.S., one of the worst governed",
    "facts": [
     "Around 1890, business turned to outright corruption",
     "Crooked politicians took over city hall",
     "The Shame of the Cities, 1904"
-   ]
+   ],
+   "img": "st1.webp"
   },
   {
    "cue": "sold",
-   "art": "st2",
    "title": "The city for sale",
    "lead": "Streets, wharves and markets sold for bribes",
    "facts": [
     "Clerks pocketed extra fees for licenses and permits",
     "City money loaned out; officials kept the interest",
     "\"Boodle\": the slang word for the bribe money"
-   ]
+   ],
+   "img": "st2.webp"
   },
   {
    "cue": "poorhouse",
-   "art": "st3",
    "title": "The poorhouse pantry",
    "lead": "Supplies for the poor went to officials' tables",
    "facts": [
     "California jellies, imported cheeses, French wines",
     "City carriages carried officials' families",
     "Greed at every level of government"
-   ]
+   ],
+   "img": "st3.webp"
   },
   {
    "cue": "Joseph Folk",
@@ -278,25 +278,25 @@
  "malloy": [
   {
    "cue": "Maine",
-   "art": "ma1",
    "title": "The Maine, 1898",
    "lead": "An American battleship explodes in Havana harbor",
    "facts": [
     "Yellow papers blamed Spain within days",
     "\"Remember the Maine!\" sold millions of copies",
     "The cause was never proved; it may have been an accident"
-   ]
+   ],
+   "img": "ma1.webp"
   },
   {
    "cue": "Red Hand",
-   "art": "ma2",
    "title": "The Red Hand",
    "lead": "Malloy's story: anarchists plan to poison the Croton reservoir",
    "facts": [
     "Source: one informant, unnamed and paid",
     "No documents",
     "The police \"won't comment\""
-   ]
+   ],
+   "img": "ma2.webp"
   },
   {
    "cue": "a headline",
