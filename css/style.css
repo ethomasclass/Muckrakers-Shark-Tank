@@ -543,3 +543,4 @@ input[type=range].slider { width: 60%; accent-color: var(--sign); }
 .set::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, transparent 40%, rgba(8,5,3,.45)); }
 .lectern-fg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 3; pointer-events: none; }
 .stage .actor { left: 6%; height: 80%; }
+.qa .actor:has(.sprite) { bottom: 0; height: 66%; }
