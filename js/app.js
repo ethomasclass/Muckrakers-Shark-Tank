@@ -239,7 +239,7 @@ async function briefingCard(run, go) {
 
 async function briefingPlay(run, go) {
   const L = setScene(`${topbar('<span class="chip"><b>Briefing</b> · Welcome to The Searchlight</span>')}<div class="stage" style="position:absolute;inset:0"></div>
-    <img class="lectern-fg" src="assets/img/lectern.webp" alt="">`, { spot: '22%', sign: false, gobo: 'left' });
+    <img class="lectern-fg" src="assets/img/lectern.webp?v=2" alt="">`, { spot: '22%', sign: false, gobo: 'left' });
   const player = await playPitch(L.querySelector('.stage'), {
     pid: 'briefing', pitch: C.briefing, paras: C.scripts.briefing.scripts.short, cut: 'short', music: settings().music, onDone: () => go('intro'),
   });
@@ -279,7 +279,7 @@ async function intro(run, pid, p, chips, go) {
 async function pitchStep(run, pid, p, chips, go) {
   const lg = await logoFor(pid);
   const L = setScene(`${topbar(`${chips}<span class="chip"><b>${esc(p.speaker)}</b> · ${esc(p.title)}</span>`)}<div class="stage" style="position:absolute;inset:0"></div>
-    <img class="lectern-fg" src="assets/img/lectern.webp" alt="">`, { spot: '22%', sign: false, gobo: 'left' });
+    <img class="lectern-fg" src="assets/img/lectern.webp?v=2" alt="">`, { spot: '22%', sign: false, gobo: 'left' });
   const player = await playPitch(L.querySelector('.stage'), {
     pid, pitch: p, paras: C.scripts[pid].scripts.short, cut: 'short', music: settings().music, onDone: () => go('questions'),
   });
